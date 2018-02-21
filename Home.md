@@ -35,12 +35,7 @@ make install
 
 **Notes:**
 - Read the notes on [the official OpenLiteSpeed page](http://open.litespeedtech.com/mediawiki/index.php/Help:Install:Command_Line#Installation_Steps) for more installation configurations.
-- You may install with BoringSSL (commit `96e744c176328b51239df6e48a8a590e4949e6c8`) to enable more SSL ciphers ([reference](https://github.com/litespeedtech/openlitespeed/issues/83)). You can modify the files according to the patch at the referenced link, then run one of two following commands to avoid compilation errors:
-```sh
-touch aclocal.m4 configure configure.ac dlossl.sh Makefile.am Makefile.in
-autoreconf -i
-```
-If you do not want to modify the files, please wait for an automated Shell script dedicated to installing with BoringSSL.
+- If you want to install with BoringSSL for extra ciphers and security, please read [this article](https://github.com/LQ2-apostrophe/openlitespeed-edgy/wiki/Installing-with-BoringSSL).
 
 ### Configuration
 
