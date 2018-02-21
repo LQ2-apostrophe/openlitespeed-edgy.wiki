@@ -2,9 +2,9 @@ In some situations, to improve speed and security of SSL connections, you may ne
 
 By default, OpenLiteSpeed (and OpenLiteSpeed Edgy) is installed with the latest fixes of OpenSSL 1.0.2. This OpenSSL version does not support such extra ciphers yet. A preferable choice is BoringSSL.
 
-OpenLiteSpeed has been compatible with BoringSSL since version 1.4.26. However, according to a local patch at [this issue](https://github.com/litespeedtech/openlitespeed/issues/83), currently OpenLiteSpeed (and OpenLiteSpeed Edgy) is compatible with the commit `96e744c176328b51239df6e48a8a590e4949e6c8` of BoringSSL.
+OpenLiteSpeed has been compatible with BoringSSL since version 1.4.26. According to a local patch at [this issue](https://github.com/litespeedtech/openlitespeed/issues/83), OpenLiteSpeed (and OpenLiteSpeed Edgy) is compatible with the commit `96e744c176328b51239df6e48a8a590e4949e6c8 (Mar 22nd, 2017 18:30:24 GMT)` of BoringSSL.
 
-Here are the steps to install OpenLiteSpeed (or OpenLiteSpeed Edgy) with BoringSSL, without modifying the source code.
+Here are the steps to install OpenLiteSpeed (or OpenLiteSpeed Edgy) with BoringSSL, without modifying any source code. (Tested up to commit `0e4a448ab8aa66a38593f68d19fa0a2e340833e4 (Jul 18th, 2017 19:58:10 GMT)` of BoringSSL.)
 
 ### Step 1: Preparation
 
